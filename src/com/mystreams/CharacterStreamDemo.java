@@ -1,6 +1,7 @@
 /**
  *  Java program to read and write character streams.
  */
+
 package com.mystreams;
 
 import java.io.*;
